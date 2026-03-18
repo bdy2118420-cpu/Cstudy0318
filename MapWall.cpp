@@ -1,9 +1,9 @@
 #include "MapWall.h"
 
-UMapWall::UMapWall()
+AMapWall::AMapWall()
 {
 }
 
-UMapWall::~UMapWall()
+AMapWall::~AMapWall()
 {
 }

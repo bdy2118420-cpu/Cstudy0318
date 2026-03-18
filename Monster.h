@@ -1,12 +1,11 @@
 #pragma once
-class UMonster
+#include "Actor.h"
+class AMonster : public AActor
 {
 public:
-	UMonster();
-	~UMonster();
+	AMonster();
+	~AMonster();
 
-	int MonsterX;
-	int MonsterY;
 
 	void MonsterMove();
 };

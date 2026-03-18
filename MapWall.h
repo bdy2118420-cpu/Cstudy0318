@@ -1,8 +1,8 @@
 #pragma once
-class UMapWall
+class AMapWall
 {
 public:
-	UMapWall();
-	~UMapWall();
+	AMapWall();
+	~AMapWall();
 };
 

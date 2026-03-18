@@ -1,14 +1,13 @@
 #include "Monster.h"
-UMonster::UMonster()
+AMonster::AMonster()
 {
-	MonsterX = 0;
-	MonsterY = 0;
+
 }
-UMonster::~UMonster()
+AMonster::~AMonster()
 {
 }
 
-void UMonster::MonsterMove()
+void AMonster::MonsterMove()
 {
 	//몬스터 이동
 }

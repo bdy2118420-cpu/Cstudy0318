@@ -1,21 +1,21 @@
 #pragma once
 
-class UPlayer;
-class UMonster;
-class UGoal;
-class UMapWall;
-class UMapFloor;
+class APlayer;
+class AMonster;
+class AGoal;
+class AMapWall;
+class AMapFloor;
 
 class UWorld
 {
 public:
 	UWorld();
 	~UWorld();
-	UPlayer* Players;
-	UMonster* Monsters;
-	UGoal* Goals;
-	UMapWall* Walls;
-	UMapFloor* Floors;
+	APlayer* Players;
+	AMonster* Monsters;
+	AGoal* Goals;
+	AMapWall* Walls;
+	AMapFloor* Floors;
 
 
 

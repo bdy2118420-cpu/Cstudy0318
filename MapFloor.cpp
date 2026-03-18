@@ -1,9 +1,9 @@
 #include "MapFloor.h"
 
-UMapFloor::UMapFloor()
+AMapFloor::AMapFloor()
 {
 }
 
-UMapFloor::~UMapFloor()
+AMapFloor::~AMapFloor()
 {
 }

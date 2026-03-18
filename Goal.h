@@ -1,11 +1,9 @@
 #pragma once
-class UGoal
+#include "Actor.h"
+class AGoal : public AActor
 {
 public:
-	UGoal();
-	~UGoal();
-
-	int GoalX;
-	int GoalY;
+	AGoal();
+	~AGoal();
 };
 

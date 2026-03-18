@@ -1,8 +1,8 @@
 #pragma once
-class UMapFloor
+class AMapFloor
 {
 public:
-	UMapFloor();
-	~UMapFloor();
+	AMapFloor();
+	~AMapFloor();
 };
 

@@ -1,37 +1,31 @@
 #include "Player.h"
-#include "Monster.h"
-#include "Goal.h"
-#include "MapWall.h"
 
 
-UPlayer::UPlayer()
+APlayer::APlayer()
 {
 
-
-	PlayerX = 0;
-	PlayerY = 0;
 }
 
-UPlayer::~UPlayer()
+APlayer::~APlayer()
 {
 }
 
-void UPlayer::PlayerMove()
+void APlayer::PlayerMove()
 {
 	//플레이어 이동
 }
 
-void UPlayer::CheckGoal()
+void APlayer::CheckGoal()
 {
 	//Goal과 같은지
 }
 
-void UPlayer::CheckWall()
+void APlayer::CheckWall()
 {
 	//Wall과 같은지
 }
 
-void UPlayer::CheckMonster()
+void APlayer::CheckMonster()
 {
 	//Monster과 같은지
 }

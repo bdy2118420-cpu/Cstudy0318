@@ -1,11 +1,10 @@
 #include "Goal.h"
 
-UGoal::UGoal()
+AGoal::AGoal()
 {
-	GoalX = 0;
-	GoalY = 0;
+
 }
 
-UGoal::~UGoal()
+AGoal::~AGoal()
 {
 }

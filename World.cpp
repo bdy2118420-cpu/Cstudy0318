@@ -7,11 +7,11 @@
 
 UWorld::UWorld()
 {
-	Players = new UPlayer;
-	Monsters = new UMonster;
-	Goals = new UGoal;
-	Walls = new UMapWall;
-	Floors = new UMapFloor;
+	Players = new APlayer;
+	Monsters = new AMonster;
+	Goals = new AGoal;
+	Walls = new AMapWall;
+	Floors = new AMapFloor;
 	//플레이어, 몬스터 , 목적지 좌표 설정
 
 	//맵 생성

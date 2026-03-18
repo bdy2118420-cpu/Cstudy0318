@@ -1,15 +1,11 @@
 #pragma once
+#include "Actor.h"
 
-
-class UPlayer
+class APlayer : public AActor
 {
 public:
-	UPlayer();
-	~UPlayer();
-
-
-	int PlayerX;
-	int PlayerY;
+	APlayer();
+	~APlayer();
 
 	void PlayerMove();
 	void CheckGoal();
